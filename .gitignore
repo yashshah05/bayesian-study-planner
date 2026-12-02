@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+
+# Google Calendar credentials
+credentials/*
+!credentials/.gitkeep
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+
+# Operating system files
+.DS_Store
+Thumbs.db

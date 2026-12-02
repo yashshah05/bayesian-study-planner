@@ -1,0 +1,13 @@
+HardConcepts,Action,ExpectedUtility,Recommended
+0,Intensive,64.5,False
+0,Light,66.8,True
+0,Rest,63.449999999999996,False
+1,Intensive,60.625,True
+1,Light,59.900000000000006,False
+1,Rest,54.34999999999999,False
+2,Intensive,56.74999999999999,True
+2,Light,53.0,False
+2,Rest,45.24999999999999,False
+3,Intensive,52.87499999999999,True
+3,Light,46.1,False
+3,Rest,36.14999999999999,False
